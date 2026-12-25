@@ -1,0 +1,20 @@
+# เฉลย
+solution.cpp
+approach.md
+examples/
+drive-exercises/
+exams/
+
+# ข้อมูลทดสอบ ใช้ใน grader
+tests/
+
+# ไฟล์ผู้สอน: tools มีเฉลยทั้งหมด ส่วน pptx มีเฉลยและบันทึกผู้สอน
+tools/
+README.teacher.md
+grader/
+slides/*.pptx
+
+# ไฟล์ที่สร้างขึ้นเอง
+node_modules/
+__pycache__/
+*.exe
